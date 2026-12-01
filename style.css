@@ -1,5 +1,9 @@
-/* */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+@font-face {
+    font-family: 'Inter';
+    src: url('./assets/fonts/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+    font-style: normal;
+    font-weight: 100 900;
+}
 
 :root {
     --color-background: hsl(0, 0%, 8%);
@@ -11,16 +15,14 @@
     --font-family: 'Inter', sans-serif;
 }
 
-/* */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/*body*/
 body {
-    min-height: 110vh;
+    min-height: 100vh;
     background-color: var(--color-background);
     font-family: var(--font-family);
     color: var(--color-white);
@@ -33,10 +35,9 @@ body {
     padding: 24px;
 }
 
-/*perfil*/
-.profile {
+.container {
     width: 100%;
-    max-width: 4384px;
+    max-width: 384px;
 
     background-color: var(--color-card);
 
@@ -46,8 +47,7 @@ body {
     text-align: center;
 }
 
-/*avatar*/
-.profile img {
+.container img {
     width: 88px;
     height: 88px;
 
@@ -57,16 +57,14 @@ body {
     margin-bottom: 24px;
 }
 
-/*nome*/
-.profile h1 {
+.container h1 {
     font-size: 24px;
     font-weight: 700;
 
     margin-bottom: 10px;
 }
 
-/*localização*/
-.profile .location {
+.location {
     color: var(--color-primary);
 
     font-size: 14px;
@@ -75,15 +73,13 @@ body {
     margin-bottom: 24px;
 }
 
-/*descrição*/
-.profile .description {
+.description {
     font-size: 14px;
     font-weight: 400;
 
     margin-bottom: 24px;
 }
 
-/*links*/
 .social-links {
     display: flex;
     flex-direction: column;
@@ -92,11 +88,10 @@ body {
 
 .social-links a {
     display: block;
-    
     width: 100%;
 
     background-color: var(--color-button);
-    color: var(--color-whote);
+    color: var(--color-white);
 
     padding: 14px;
     border-radius: 8px;
@@ -110,19 +105,16 @@ body {
                 color 0.3s ease;
 }
 
-/*efeito-mouse*/
 .social-links a:hover {
     background-color: var(--color-primary);
     color: var(--color-background);
 }
 
-/*acessibilidade-teclado*/
 .social-links a:focus-visible {
     outline: 2px solid var(--color-primary);
     outline-offset: 3px;
 }
 
-/*footer*/
 .attribution {
     margin-top: 24px;
 
@@ -141,17 +133,16 @@ body {
     text-decoration: underline;
 }
 
-/*responsividade*/
-@media (max-width: 600px) {
+@media (max-width: 480px) {
     body {
         padding: 16px;
     }
 
-    .profile {
+    .container {
         padding: 24px;
     }
 
-    .profile h1 {
+    .container h1 {
         font-size: 24px;
     }
 }
