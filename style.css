@@ -1,0 +1,157 @@
+/* */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --color-background: hsl(0, 0%, 8%);
+    --color-card: hsl(0, 0%, 12%);
+    --color-button: hsl(0, 0%, 20%);
+    --color-primary: hsl(75, 94%, 57%);
+    --color-white: hsl(0, 0%, 100%);
+
+    --font-family: 'Inter', sans-serif;
+}
+
+/* */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*body*/
+body {
+    min-height: 110vh;
+    background-color: var(--color-background);
+    font-family: var(--font-family);
+    color: var(--color-white);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 24px;
+}
+
+/*perfil*/
+.profile {
+    width: 100%;
+    max-width: 4384px;
+
+    background-color: var(--color-card);
+
+    padding: 40px;
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+/*avatar*/
+.profile img {
+    width: 88px;
+    height: 88px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    margin-bottom: 24px;
+}
+
+/*nome*/
+.profile h1 {
+    font-size: 24px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+/*localização*/
+.profile .location {
+    color: var(--color-primary);
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 24px;
+}
+
+/*descrição*/
+.profile .description {
+    font-size: 14px;
+    font-weight: 400;
+
+    margin-bottom: 24px;
+}
+
+/*links*/
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.social-links a {
+    display: block;
+    
+    width: 100%;
+
+    background-color: var(--color-button);
+    color: var(--color-whote);
+
+    padding: 14px;
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+/*efeito-mouse*/
+.social-links a:hover {
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+/*acessibilidade-teclado*/
+.social-links a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+/*footer*/
+.attribution {
+    margin-top: 24px;
+
+    font-size: 11px;
+    text-align: center;
+
+    color: var(--color-primary);
+}
+
+.attribution a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.attribution a:hover {
+    text-decoration: underline;
+}
+
+/*responsividade*/
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    .profile {
+        padding: 24px;
+    }
+
+    .profile h1 {
+        font-size: 24px;
+    }
+}
